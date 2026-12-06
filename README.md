@@ -5,7 +5,7 @@
 > and evidence implementation skills. No real customer data appears anywhere in it.
 
 **Certification track:** Agentforce Specialist
-**Salesforce org:** Developer Edition (CLI alias `devorg`)
+**Salesforce org:** Developer Edition (historical CLI alias `devorg`; supplied 7 December identity evidence confirms `meridian-care` returns Meridian Appliance Care). Alias mappings are machine-specific; verify the explicit target before operations.
 **Lab:** working copy maintained on `salesforce-dev` (Ubuntu 24.04 LTS, VirtualBox VM on my own hardware). `salesforce-dev` is my role name for the Ubuntu lab.
 **Scope:** 6 weeks | discovery, Service Cloud build, Agentforce agent, ticket operations, reporting and a live incident, executive debrief
 
@@ -28,9 +28,7 @@ verification records for the work actually completed.
 
 ## Progress
 
-**Status:** The project scope is defined, but the build log currently
-contains no completed entries. The scope above describes intended work;
-completion is not established by this README.
+**Status:** Baseline currency and Case configuration observations are recorded in the [7 December evidence](evidence/2026-12-07/setup-baseline/README.md). Existing design deliverables and inspection evidence do not establish completed implementation or tested outcomes. No configuration changes or functional tests were performed in this baseline session.
 
 
 Build log lives in `deliverables/build-log.md` — every change with its date,
